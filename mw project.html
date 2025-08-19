@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FLIX</title>
+        <link rel="icon" href="https://i.ibb.co/4nhzKn94/website-logo-removebg-preview.png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+        <style>
+            html {
+                scroll-behavior: smooth;
+            }
+            
+            body {
+                font-family:  "Orbitron", serif;
+                margin: 0;
+                background-color: black;
+                height: 100vh;
+                color: white;
+            }
+
+            header {
+                display: flex;
+                justify-content: flex-start;
+                align-items: center;
+                font-size: 1.6vw;
+                background: linear-gradient(to right, red, rgb(54, 54, 54));
+                color: black;
+                box-shadow: 0 0 1vw black;
+                height: 6vw;
+            }
+
+            #header-logo {
+                height: 3vw;
+                margin-right: 1vw;
+                margin-left: 4.5vw;
+            }
+
+            #page-details {
+                background: ;
+            }
+
+            form {
+                display: grid;
+                justify-content: center;
+                align-items: center;
+                margin-top: 10vw;
+            }
+
+            .form-details {
+                display: flex;
+                padding: 1vw;
+                width: 25vw;
+                justify-content: space-between;
+                font-size: 1.5vw;
+            }
+
+            #submit-btn {
+                font-size: 1.8vw;
+                border: 0.2vw solid red;
+                border-radius: 0.5vw;
+                font-family:  "Orbitron", serif;
+                background: transparent;
+                margin-top: 4vw;
+                color: white;
+            }
+                #submit-btn:hover {
+                    background: linear-gradient(to bottom, red, red,transparent);
+                }
+
+            footer {
+                text-align : center;
+                position: relative;
+                bottom: 0;
+                color: white;
+            }
+
+            #login-page {
+                display: block;
+            }
+
+            #home-page {
+                display: none;
+            }
+                #intro {
+                    background: url("https://www.fubiz.net/wp-content/uploads/2016/03/bwemptycinemas3-950x743.jpg");
+                    background-size: cover;
+                    background-position: bottom;
+                    background-blend-mode: lighten;
+                    padding: 10vw 0;
+                }
+                    #intro-heading {
+                        font-size: 3vw;
+                        color: black;
+                        text-align: center;
+                        margin-top: 8vw;
+                        text-shadow: 0 0 1vw white;
+                    }
+                #choose-option {
+                    background: linear-gradient(to bottom, red, transparent);
+                    padding: 4vw 0;
+                }
+                    .option-btn {
+                        font-size: 1.8vw;
+                        border: 0.2vw solid white;
+                        border-radius: 0.5vw;
+                        font-family:  "Orbitron", serif;
+                        background: transparent;
+                        color: white;
+                        margin: 4vw 4vw;
+                    }
+
+                #shows, #streaming, #plans {
+                    margin: 3vw;
+                }
+
+                .shows-posters {
+                    display: flex;
+                    margin-bottom: 10cm;
+                }
+
+                .shows-posters img {
+                    height: 20vw;
+                }
+
+                a {
+                    text-decoration: none;
+                    color: white;
+                }
+
+                .stream-videos {
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-around;
+                }
+
+                .stream-videos iframe {
+                    width: 40vw;
+                    height: 15vw;
+                }
+
+                .show-plans {
+                    display:flex;
+                    text-align: center;
+                }
+
+                .show-plans img {
+                    height: 15cm;
+                }
+                 
+                figure {
+                    text-align: center;
+                }
+
+                figcaption {
+                    margin-top: 2vw;
+                }
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <img id="header-logo" src="https://i.ibb.co/4nhzKn94/website-logo-removebg-preview.png" alt="website logo">
+            <h1>FLIX</h1>
+        </header>
+        <main>
+            <section id="login-page">
+                <div id="page-details">
+                    <form> 
+                        <div class="form-details">
+                            <label for="username">Name:</label>
+                            <input type="text" id="name" name="username">
+                        </div>
+                        <div class="form-details">
+                            <label for="password">Password:</label>
+                            <input type="password" id="password" name="password">
+                        </div>
+                    </form>
+                    <center><input type="submit" value="login" id="submit-btn"></center>
+                </div>
+                <br><br><br><br><br><br><br><br><br><br><br>
+            </section>
+            <section id="home-page">
+                <div id="intro">
+                    <div id="intro-heading">
+                        <img id="header-logo" src="https://i.ibb.co/4nhzKn94/website-logo-removebg-preview.png" alt="website logo">
+                        <h1>Welcome to the Flix</h1>
+                        <h6>Explore ways for Entertainment.</h6>
+                    </div>
+                </div>
+                <center id="choose-option">
+                    <h1>WHAT'S YOUR LOOKING FOR?</h1>
+                    <div>
+                        <a class="option-btn" href="#shows">Available shows now</a>
+                        <a class="option-btn" href="#streaming">Direct streaming</a>
+                        <a class="option-btn" href="#plans">subscription</a>
+                    </div>
+                </center>
+                <div id="shows">
+                    <h3>Available shows</h3>
+                    <hr>
+                    <div class="shows-posters">
+                        <figure>
+                            <a href="https://in.bookmyshow.com/explore/movies">
+                                <img src="https://m.media-amazon.com/images/M/MV5BZGE5YWFiODQtZTZlOC00NWFhLWJiNmUtMjZmMjdhY2JlZWQ3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="poster">
+                                <figcaption>Bairavam</figcaption>
+                            </a>
+                        </figure>
+                        <figure>
+                            <a href="https://in.bookmyshow.com/explore/movies">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdSpmoGzRw1uMESCjtFiEoD_QeRCMJ0veTTA&s" alt="poster">
+                            <figcaption>Tung Life</figcaption>
+                            </a>
+                        </figure>
+                        <figure>
+                            <a href="https://in.bookmyshow.com/explore/movies">
+                            <img src="https://upload.wikimedia.org/wikipedia/en/0/09/HIT_-_The_Third_Case.jpg" alt="poster">
+                            <figcaption>HIT 3</figcaption>
+                            </a>
+                        </figure>
+                        <figure>
+                            <a href="https://in.bookmyshow.com/explore/movies">
+                            <img src="https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/-single-et00441505-1747219152.jpg" alt="poster">
+                            <figcaption>#Single</figcaption>
+                            </a>
+                        </figure>
+                    </div>
+                </div>
+                <div id="streaming">
+                    <h3>Direct Streaming</h3>
+                    <hr>
+                    <div class="stream-videos">
+                        <figure>
+                            <iframe src="https://www.youtube.com/embed/g3JUbgOHgdw?si=hPk1flTX2eNPCrbG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <figcaption>Pushpa 2</figcaption>
+                        </figure>
+                        <figure>
+                            <iframe src="https://www.youtube.com/embed/0f1sgQSdoDE?si=2bfmV0vRaeN0okp1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
+                            <figcaption>Court</figcaption>
+                        </figure>
+                        <figure>
+                            <iframe src="https://www.youtube.com/embed/oFJxjVVovQo?si=XsfAjLfdNcJvcTEd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <figcaption>Most Eligibile Bachelor</figcaption>
+                        </figure>
+                        <figure>
+                            <iframe src="https://www.youtube.com/embed/AsvGScyj4gw?si=x3Z3UbKgZdRuecF9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <figcaption>Kushi</figcaption>
+                        </figure>                
+                    </div>
+                </div>
+                <div id="plans">
+                    <h3>Subscrition</h3>
+                    <hr>
+                    <div class="show-plans">
+                        <figure>
+                            <a>
+                            <img src="https://i.ibb.co/67MSd0qf/Whats-App-Image-2025-06-03-at-19-18-02-621b3262.jpg" alt="sub">
+                            <figurecaption>Monthly Plan</figurecaption>
+                            </a>
+                        </figure>
+                        <figure>
+                            <a>
+                            <img src="https://i.ibb.co/vCB0Gps9/Whats-App-Image-2025-06-03-at-19-18-01-9b7a6362.jpg" alt="sub">
+                            <figurecaption>Annual plan</figurecaption>
+                            </a>
+                        </figure>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2025 FLIX</p>
+            <br>
+        </footer>
+        <script>
+            document.getElementById("submit-btn").addEventListener("click", function() {
+            document.getElementById("login-page").style.display = "none";
+            document.getElementById("home-page").style.display = "block";
+        });
+        </script>
+    </body>    
+</html>
